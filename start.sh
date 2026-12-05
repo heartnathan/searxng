@@ -8,4 +8,4 @@ if [ -z "$SEARXNG_SECRET" ]; then
   export SEARXNG_SECRET
 fi
 exec python -m granian --interface wsgi --host 0.0.0.0 --port "${PORT:-${SEARXNG_PORT:-8888}}" \
-  --blocking-threads 4 searx.webapp:app
+  --blocking-threads 4 pxxl_app:app
