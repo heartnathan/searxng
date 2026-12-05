@@ -1,0 +1,4 @@
+[build]
+entryFile = "run.py"
+startCommand = "python run.py"
+port = 8888
