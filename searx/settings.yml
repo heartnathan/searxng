@@ -84,11 +84,12 @@ search:
   # formats: [html, csv, json, rss]
   formats:
     - html
+    - json
 
 server:
   # Is overwritten by ${SEARXNG_PORT} and ${SEARXNG_BIND_ADDRESS}
   port: 8888
-  bind_address: "127.0.0.1"
+  bind_address: "0.0.0.0"
   # public URL of the instance, to ensure correct inbound links. Is overwritten
   # by ${SEARXNG_BASE_URL}.
   base_url: false  # "http://example.com/location"
@@ -292,15 +293,15 @@ categories_as_tabs:
 
 engines:
   - name: 360search
+    disabled: true
     engine: 360search
     shortcut: 360so
     timeout: 20.0
-    disabled: true
 
   - name: 360search videos
+    disabled: true
     engine: 360search_videos
     shortcut: 360sov
-    disabled: true
 
   - name: 500px
     engine: 500px
@@ -331,9 +332,9 @@ engines:
       results: HTML
 
   - name: acfun
+    disabled: true
     engine: acfun
     shortcut: acf
-    disabled: true
 
   - name: astrophysics data system
     engine: astrophysics_data_system
@@ -504,25 +505,25 @@ engines:
     categories: music
 
   - name: baidu
+    disabled: true
     baidu_category: general
     categories: [general]
     engine: baidu
     shortcut: bd
-    disabled: true
 
   - name: baidu images
+    disabled: true
     baidu_category: images
     categories: [images]
     engine: baidu
     shortcut: bdi
-    disabled: true
 
   - name: baidu kaifa
+    disabled: true
     baidu_category: it
     categories: [it]
     engine: baidu
     shortcut: bdk
-    disabled: true
 
   - name: wikipedia
     engine: wikipedia
@@ -532,9 +533,9 @@ engines:
     categories: [general]
 
   - name: bilibili
+    disabled: true
     engine: bilibili
     shortcut: bil
-    disabled: true
 
   - name: bing
     engine: bing
@@ -633,12 +634,11 @@ engines:
   # - https://docs.searxng.org/dev/engines/online/chinaso.html
 
   - name: chinaso news
+    disabled: true
     engine: chinaso
     shortcut: chinaso
     categories: [news]
     chinaso_news_source: all
-    disabled: true
-    inactive: true
 
   - name: cl0q
     engine: json_engine
@@ -1224,50 +1224,55 @@ engines:
     disabled: true
 
   - name: google
+    disabled: true
     engine: google
     shortcut: go
-    disabled: true
 
   - name: google images
+    disabled: true
     engine: google_images
     shortcut: goi
-    disabled: true
 
   - name: google news
+    disabled: true
     engine: google_news
     shortcut: gon
 
   - name: google videos
+    disabled: true
     engine: google_videos
     shortcut: gov
 
   - name: google cse
+    disabled: true
     engine: google_cse
     shortcut: goc
 
   - name: google cse images
+    disabled: true
     engine: google_cse
     categories: [images, web]
     google_categ: image
     shortcut: goci
 
   - name: google scholar
+    disabled: true
     engine: google_scholar
     shortcut: gos
 
   - name: google play apps
+    disabled: true
     engine: google_play
     categories: [it, apps]
     shortcut: gpa
     play_categ: apps
-    disabled: true
 
   - name: google play movies
+    disabled: true
     engine: google_play
     categories: videos
     shortcut: gpm
     play_categ: movies
-    disabled: true
 
   - name: grokipedia
     engine: grokipedia
@@ -1404,9 +1409,9 @@ engines:
     disabled: true
 
   - name: iqiyi
+    disabled: true
     engine: iqiyi
     shortcut: iq
-    disabled: true
 
   - name: jina
     engine: jina
@@ -2103,18 +2108,18 @@ engines:
     engine: pypi
 
   - name: quark
+    disabled: true
     quark_category: general
     categories: [general]
     engine: quark
     shortcut: qk
-    disabled: true
 
   - name: quark images
+    disabled: true
     quark_category: images
     categories: [images]
     engine: quark
     shortcut: qki
-    disabled: true
 
   - name: qwant
     qwant_categ: web
@@ -2281,24 +2286,24 @@ engines:
     shortcut: shs
 
   - name: sogou
+    disabled: true
     engine: sogou
     shortcut: sogou
-    disabled: true
 
   - name: sogou images
+    disabled: true
     engine: sogou_images
     shortcut: sogoui
-    disabled: true
 
   - name: sogou videos
+    disabled: true
     engine: sogou_videos
     shortcut: sogouv
-    disabled: true
 
   - name: sogou wechat
+    disabled: true
     engine: sogou_wechat
     shortcut: sogouw
-    disabled: true
 
   - name: soundcloud
     engine: soundcloud
